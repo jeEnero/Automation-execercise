@@ -3,7 +3,7 @@ import {BASE_URL} from '../util/URL'
 
 test('Contact Form', async({page}) => {
     await page.goto(BASE_URL)
-     await expect(page).toHaveTitle(/Automation Exercise/)
+    await expect(page).toHaveTitle(/Automation Exercise/)
     await page.getByRole('link', {name: ' Contact us'}).click()
     await expect(page.getByText('Get In Touch')).toBeVisible()
     await page.locator('input[data-qa = name]').fill('Jerome')
